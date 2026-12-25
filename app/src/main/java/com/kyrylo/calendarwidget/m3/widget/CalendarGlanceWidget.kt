@@ -621,17 +621,22 @@ private fun DayCellView(
         CalendarSizeBucket.STANDARD_4X3 -> 9.dp
         CalendarSizeBucket.TALL_4X4_PLUS -> 10.dp
     }
+    val hasSubContent = cell.hasBirthday || cell.eventColors.isNotEmpty() || (cell.lunarDayLabel != null && bucket != CalendarSizeBucket.COMPACT_4X2)
+    // Large 42dp Today badge centered on the full cell cleanly encloses both the date digits AND
+    // the gift icon / event dots with generous margin inside Circle, Squircle, and Cookie shapes.
     val todayBadgeSizeDp = when (bucket) {
-        CalendarSizeBucket.COMPACT_4X2 -> 26f
-        CalendarSizeBucket.STANDARD_4X3 -> 36f
-        CalendarSizeBucket.TALL_4X4_PLUS -> 39f
+        CalendarSizeBucket.COMPACT_4X2 -> 30f
+        CalendarSizeBucket.STANDARD_4X3 -> if (hasSubContent) 42f else 38f
+        CalendarSizeBucket.TALL_4X4_PLUS -> if (hasSubContent) 45f else 40f
     }
     val todayCanvasHeightDp = when (bucket) {
-        CalendarSizeBucket.COMPACT_4X2 -> 30f
-        CalendarSizeBucket.STANDARD_4X3 -> 41f
-        CalendarSizeBucket.TALL_4X4_PLUS -> 45f
+        CalendarSizeBucket.COMPACT_4X2 -> 32f
+        CalendarSizeBucket.STANDARD_4X3 -> 43f
+        CalendarSizeBucket.TALL_4X4_PLUS -> 47f
     }
-    val todayCenterYOffsetDp = -(indicatorHeightDp.value / 2f)
+    // When Today has events/birthdays, center the badge around the combined (number + indicators) block;
+    // when Today has no events, shift slightly upward so it centers cleanly behind the digits alone.
+    val todayCenterYOffsetDp = if (hasSubContent) 0f else -(indicatorHeightDp.value / 2f)
 
     val numberColor = when {
         cell.isToday -> palette.todayText
@@ -648,6 +653,7 @@ private fun DayCellView(
         colorMode = config.indicatorColorMode,
         palette = palette,
         dimmed = !cell.isCurrentMonth,
+        isToday = cell.isToday,
     )
 
     val clickAction = actionRunCallback<DayCellClickAction>(
@@ -707,7 +713,7 @@ private fun DayCellView(
                     provider = ImageProvider(indicatorBitmap),
                     contentDescription = null,
                     modifier = GlanceModifier
-                        .width(38.dp)
+                        .width(34.dp)
                         .height(indicatorHeightDp),
                     contentScale = ContentScale.Fit,
                 )
@@ -715,7 +721,7 @@ private fun DayCellView(
                 Text(
                     text = cell.lunarDayLabel,
                     style = TextStyle(
-                        color = ColorProvider(Color(palette.adjacentDayText)),
+                        color = ColorProvider(Color(if (cell.isToday) palette.todayText else palette.adjacentDayText)),
                         fontSize = 8.sp,
                         fontWeight = FontWeight.Normal,
                         textAlign = TextAlign.Center,

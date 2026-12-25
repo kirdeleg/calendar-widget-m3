@@ -340,15 +340,18 @@ private fun PreviewDayCell(
         config.highlightWeekends && cell.isWeekend -> palette.weekendText
         else -> palette.dayText
     }
+    val hasSubContent = cell.hasBirthday || cell.eventColors.isNotEmpty() || cell.lunarDayLabel != null
+    val todaySizeDp = if (hasSubContent) 42f else 38f
+    val todayOffsetDp = if (hasSubContent) 0f else -4.5f
     val todayBitmap = if (cell.isToday) {
-        remember(config.todayMarkerShape, palette.todayBg) {
+        remember(config.todayMarkerShape, palette.todayBg, todaySizeDp, todayOffsetDp) {
             CalendarWidgetRenderer.renderTodayBadge(
                 context = context,
-                sizeDp = 36f,
+                sizeDp = todaySizeDp,
                 shape = config.todayMarkerShape,
                 fillColor = palette.todayBg,
-                canvasHeightDp = 41f,
-                centerYOffsetDp = -4.5f,
+                canvasHeightDp = 43f,
+                centerYOffsetDp = todayOffsetDp,
             ).asImageBitmap()
         }
     } else {
@@ -361,6 +364,7 @@ private fun PreviewDayCell(
         config.indicatorColorMode,
         palette,
         cell.isCurrentMonth,
+        cell.isToday,
     ) {
         CalendarWidgetRenderer.renderDayIndicators(
             context = context,
@@ -370,6 +374,7 @@ private fun PreviewDayCell(
             colorMode = config.indicatorColorMode,
             palette = palette,
             dimmed = !cell.isCurrentMonth,
+            isToday = cell.isToday,
         )?.asImageBitmap()
     }
 
@@ -382,8 +387,8 @@ private fun PreviewDayCell(
                 bitmap = todayBitmap,
                 contentDescription = null,
                 modifier = Modifier
-                    .width(36.dp)
-                    .height(41.dp),
+                    .width(todaySizeDp.dp)
+                    .height(43.dp),
             )
         }
 
@@ -410,14 +415,14 @@ private fun PreviewDayCell(
                     bitmap = indicatorBitmap,
                     contentDescription = null,
                     modifier = Modifier
-                        .width(38.dp)
+                        .width(34.dp)
                         .height(9.dp),
                     contentScale = ContentScale.Fit,
                 )
             } else if (cell.lunarDayLabel != null) {
                 Text(
                     text = cell.lunarDayLabel,
-                    color = Color(palette.adjacentDayText),
+                    color = Color(if (cell.isToday) palette.todayText else palette.adjacentDayText),
                     fontSize = 8.sp,
                     lineHeight = 9.sp,
                     maxLines = 1,

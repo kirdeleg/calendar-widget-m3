@@ -208,6 +208,8 @@ object CalendarWidgetRenderer {
     /**
      * Renders the crisp indicator strip tightly hugging the day number above it:
      * signature birthday gift icon (🎁) + up to 4 clearly legible colored event dots or M3 bars.
+     * On [isToday], uses high-contrast colors against [WidgetPalette.todayBg] so the gift icon
+     * and dots remain crystal clear inside the Today highlight.
      */
     fun renderDayIndicators(
         context: Context,
@@ -217,14 +219,15 @@ object CalendarWidgetRenderer {
         colorMode: IndicatorColorMode,
         palette: WidgetPalette,
         dimmed: Boolean,
+        isToday: Boolean = false,
     ): Bitmap? {
         if (!hasBirthday && eventColors.isEmpty()) return null
 
-        val widthDp = 42f
-        val heightDp = 10f
+        val widthDp = 38f
+        val heightDp = 9f
         val scale = context.resources.displayMetrics.density.coerceIn(1.5f, 3.5f)
-        val w = (widthDp * scale).roundToInt().coerceAtLeast(56)
-        val h = (heightDp * scale).roundToInt().coerceAtLeast(16)
+        val w = (widthDp * scale).roundToInt().coerceAtLeast(52)
+        val h = (heightDp * scale).roundToInt().coerceAtLeast(15)
         val bitmap = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(bitmap)
 
@@ -235,12 +238,21 @@ object CalendarWidgetRenderer {
                 IndicatorColorMode.CALENDAR_COLORS -> original
                 IndicatorColorMode.DYNAMIC_M3 -> palette.dynamicDotColors[idx % palette.dynamicDotColors.size]
             }
-            applyAlphaFactor(base, alphaFactor)
+            val contrasted = if (isToday) {
+                val contrast = ColorUtils.calculateContrast(
+                    ColorUtils.setAlphaComponent(base, 255),
+                    ColorUtils.setAlphaComponent(palette.todayBg, 255),
+                )
+                if (contrast < 2.8) palette.todayText else base
+            } else {
+                base
+            }
+            applyAlphaFactor(contrasted, alphaFactor)
         }
 
-        val giftSize = h * 0.90f
+        val giftSize = h * 0.88f
         val dotRadius = h * 0.26f
-        val barWidth = h * 0.95f
+        val barWidth = h * 0.92f
         val barHeight = h * 0.34f
         val gap = h * 0.28f
 
@@ -255,12 +267,12 @@ object CalendarWidgetRenderer {
         val fitScale = if (totalWidth > w - 2f) (w - 2f) / totalWidth else 1f
         val scaledTotal = totalWidth * fitScale
         var x = (w - scaledTotal) / 2f
-        // Slightly top-biased so dots and gift icon hug the day number closely
         val cy = h * 0.45f
 
         if (hasBirthday) {
             val gSize = giftSize * fitScale
-            val giftColor = applyAlphaFactor(palette.giftColor, alphaFactor)
+            val rawGift = if (isToday) palette.todayText else palette.giftColor
+            val giftColor = applyAlphaFactor(rawGift, alphaFactor)
             drawGiftBoxIcon(canvas, x, (cy - gSize / 2f).coerceAtLeast(0f), gSize, giftColor)
             x += gSize + gap * fitScale
         }
