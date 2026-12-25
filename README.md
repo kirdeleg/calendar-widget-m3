@@ -8,6 +8,18 @@ A modern **Material 3 Expressive** monthly calendar home screen widget for Andro
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/01_home_widget.png" width="19%" alt="Home screen 4x4 widget" />
+  <img src="docs/screenshots/04_agenda_popup.png" width="19%" alt="Day Agenda Popup" />
+  <img src="docs/screenshots/05_month_picker.png" width="19%" alt="Month & Year Switcher Popup" />
+  <img src="docs/screenshots/02_themes.png" width="19%" alt="Widget Themes Gallery" />
+  <img src="docs/screenshots/03_settings.png" width="19%" alt="Settings & Made in Ukraine" />
+</p>
+
+---
+
 ## Features
 
 - **Clean 4×4+ Monthly Grid (No Clutter, No Arrows)**
