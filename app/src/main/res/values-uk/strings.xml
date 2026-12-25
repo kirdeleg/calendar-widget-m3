@@ -1,0 +1,141 @@
+<resources>
+    <string name="app_name">Календар M3</string>
+    <string name="widget_name">Місяць Календар M3</string>
+    <string name="widget_description">Місячний віджет календаря у стилі Material 3 Expressive (4×4+) з подіями, днями народження та спливаючим розкладом.</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_widget">Віджети</string>
+    <string name="tab_calendars">Календарі</string>
+    <string name="tab_settings">Налаштування</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_add_event">Додати подію</string>
+    <string name="cd_open_settings">Налаштування віджета</string>
+    <string name="cd_prev_day">Попередній день</string>
+    <string name="cd_next_day">Наступний день</string>
+    <string name="cd_prev_year">Попередній рік</string>
+    <string name="cd_next_year">Наступний рік</string>
+    <string name="cd_close">Закрити</string>
+
+    <!-- Relative Dates & Popup -->
+    <string name="rel_today">Сьогодні</string>
+    <string name="rel_tomorrow">Завтра</string>
+    <string name="rel_yesterday">Вчора</string>
+    <string name="rel_in_days">Через %1$d дн.</string>
+    <string name="rel_days_ago">%1$d дн. тому</string>
+    <string name="label_all_day">Весь день</string>
+    <string name="label_birthday">День народження</string>
+    <string name="birthday_age_badge">🎂 %1$d</string>
+    <string name="popup_no_events">На цей день подій немає</string>
+    <string name="permission_calendar_needed_popup">Надайте доступ до Календаря в застосунку, щоб бачити ваші події.</string>
+    <string name="action_open_app_settings">Відкрити застосунок</string>
+    <string name="action_open_calendar">Календар</string>
+    <string name="action_add_event">Додати подію</string>
+
+    <!-- Hero & Per-Widget Selector -->
+    <string name="hero_active_section">Активна секція</string>
+    <string name="hero_no_widgets_desc">Налаштуйте шаблон віджета 4×4 і додайте його на головний екран. Кожен доданий віджет матиме свою окрему секцію.</string>
+    <string name="hero_placed_widgets_desc">Додано віджетів на екран: %1$d. Усі зміни миттєво застосовуються до обраного віджета.</string>
+    <string name="action_refresh">Оновити</string>
+    <string name="action_to_home_screen">На екран</string>
+    <string name="widget_slot_name">Віджет #%1$d</string>
+    <string name="widget_template_name">Шаблон віджета</string>
+    <string name="pin_widget_sent">Запит на додавання віджета на головний екран надіслано.</string>
+    <string name="pin_widget_unsupported">Лаунчер не підтримує автоматичне додавання — додайте «Місяць Календар M3» вручну.</string>
+    <string name="configure_done">Застосувати до віджета</string>
+    <string name="preview_size_badge">4×4</string>
+    <string name="preview_demo_subtitle">Демо-події • надайте доступ до Календаря для реальних даних</string>
+    <string name="preview_live_subtitle">Живий перегляд • Dynamic Color</string>
+
+    <!-- Themes -->
+    <string name="section_themes">Тема віджета</string>
+    <string name="section_themes_subtitle">Автоматично підлаштовується під кольори шпалер</string>
+    <string name="theme_month_classic">Month Classic M3</string>
+    <string name="theme_month_classic_short">Шапка + круглий FAB</string>
+    <string name="theme_m3_expressive">M3 Expressive</string>
+    <string name="theme_m3_expressive_short">Суцільна картка Pixel</string>
+    <string name="theme_surface_minimal">Surface Minimal</string>
+    <string name="theme_surface_minimal_short">Чистий мінімалізм</string>
+    <string name="theme_translucent_glass">Напівпрозорий</string>
+    <string name="theme_translucent_glass_short">М’який фон шпалер</string>
+    <string name="theme_amoled_contrast">AMOLED</string>
+    <string name="theme_amoled_contrast_short">Глибокий чорний</string>
+    <string name="theme_tonal_accent">Тональний M3</string>
+    <string name="theme_tonal_accent_short">Насичений Material You</string>
+
+    <!-- Visual Customization -->
+    <string name="section_appearance">Стиль та індикатори</string>
+    <string name="section_appearance_subtitle">Форма «Сьогодні», крапки подій і прозорість</string>
+    <string name="label_today_shape">Форма маркера «Сьогодні»</string>
+    <string name="shape_circle">Коло</string>
+    <string name="shape_squircle">Сквіркл</string>
+    <string name="shape_cookie">Хвиля</string>
+    <string name="label_indicator_style">Індикатори подій</string>
+    <string name="indicator_dots">Крапки</string>
+    <string name="indicator_bars">Риски</string>
+    <string name="label_indicator_colors">Кольори індикаторів</string>
+    <string name="color_mode_calendar">Календарі</string>
+    <string name="color_mode_dynamic">Material You</string>
+    <string name="label_bg_opacity">Непрозорість фону</string>
+
+    <!-- Calendars Screen -->
+    <string name="section_permissions">Системні дозволи</string>
+    <string name="section_permissions_subtitle">Потрібні для синхронізації подій та днів народження</string>
+    <string name="perm_calendar_title">Доступ до Календаря</string>
+    <string name="perm_calendar_desc">Події Google та локальних календарів</string>
+    <string name="perm_contacts_title">Доступ до Контактів (опціонально)</string>
+    <string name="perm_contacts_desc">Дні народження друзів із подарунком та віком</string>
+    <string name="perm_granted">Надано ✓</string>
+    <string name="perm_grant">Надати</string>
+    <string name="section_birthdays">Дні народження</string>
+    <string name="section_birthdays_subtitle">Відображення для «%1$s»</string>
+    <string name="setting_show_gift_icon">Іконка подарунка для ДН</string>
+    <string name="setting_show_gift_icon_desc">Мініатюрний подарунок під датою дня народження</string>
+    <string name="setting_contacts_birthdays">Дні народження з Контактів</string>
+    <string name="setting_contacts_birthdays_desc">Підтягувати дати з адресної книги</string>
+    <string name="section_calendars_for_widget">Календарі для «%1$s»</string>
+    <string name="no_calendars_found">Календарів не знайдено. Надайте дозвіл або синхронізуйте акаунт.</string>
+    <string name="calendar_local_account">Локальні календарі</string>
+
+    <!-- Settings Screen -->
+    <string name="section_grid_layout">Сітка та календар</string>
+    <string name="section_grid_layout_subtitle">Параметри відображення для «%1$s»</string>
+    <string name="section_interaction">Кнопки та взаємодія</string>
+    <string name="section_interaction_subtitle">Дія по тапу, кнопки в шапці та назва секції</string>
+    <string name="label_custom_widget_name">Назва секції віджета</string>
+    <string name="hint_custom_widget_name">Наприклад: Особистий, Робочий…</string>
+    <string name="label_first_day_of_week">Перший день тижня</string>
+    <string name="first_day_system">Система</string>
+    <string name="first_day_monday">ПН</string>
+    <string name="first_day_sunday">НД</string>
+    <string name="first_day_saturday">СБ</string>
+    <string name="label_day_tap_action">Натискання на день</string>
+    <string name="tap_action_popup">Спливаючий список</string>
+    <string name="tap_action_calendar">Відкрити календар</string>
+    <string name="setting_week_numbers">Показувати номери тижнів</string>
+    <string name="setting_highlight_weekends">Виділяти вихідні</string>
+    <string name="setting_adjacent_days">Показувати дні сусідніх місяців</string>
+    <string name="setting_adjacent_events">Індикатори на сусідніх місяцях</string>
+    <string name="setting_lunar_calendar">Показувати місячний календар</string>
+    <string name="setting_show_add_button">Показувати кнопку + на віджеті</string>
+    <string name="setting_show_menu_button">Показувати кнопку ☰ на віджеті</string>
+    <string name="action_reset_to_current_month">Повернути віджет на поточний місяць</string>
+
+    <string name="section_language">Мова застосунку та віджетів</string>
+    <string name="section_language_subtitle">Змінюється миттєво для інтерфейсу і всіх віджетів</string>
+    <string name="lang_system">Системна</string>
+    <string name="lang_ukrainian">Українська</string>
+    <string name="lang_english">English</string>
+    <string name="section_calendar_app">Календар та синхронізація</string>
+    <string name="section_calendar_app_subtitle">Застосунок для створення й перегляду подій</string>
+    <string name="preferred_calendar_auto">Системний за замовчуванням</string>
+    <string name="action_refresh_all_widgets">Оновити всі віджети зараз</string>
+    <string name="snackbar_widgets_refreshed">Віджети оновлено.</string>
+
+    <!-- Support Ukraine -->
+    <string name="section_ukraine_title">Створено в Україні 🇺🇦</string>
+    <string name="section_ukraine_subtitle">Безкоштовно, без реклами й трекерів</string>
+    <string name="section_ukraine_body">Цей віджет було створено в Україні під час російських бомбардувань. Якщо він вам подобається — підтримайте Україну донатом.</string>
+    <string name="donate_u24_label">Підтримати через UNITED24</string>
+    <string name="donate_savelife_label">Підтримати «Повернись живим»</string>
+</resources>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle elevation shadow under calendar card -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M41,35 H65 A11,11 0 0,1 76,46 V66 A11,11 0 0,1 65,77 H41 A11,11 0 0,1 30,66 V46 A11,11 0 0,1 41,35 Z" />
+
+    <!-- Crisp pure white calendar page (high contrast against Tone-70 dynamic background) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M41,33 H65 A11,11 0 0,1 76,44 V64 A11,11 0 0,1 65,75 H41 A11,11 0 0,1 30,64 V44 A11,11 0 0,1 41,33 Z" />
+
+    <!-- Deep dynamic tonal header band (Tone 30) -->
+    <path
+        android:fillColor="@android:color/system_accent1_700"
+        android:pathData="M30,45.5 V44 A11,11 0 0,1 41,33 H65 A11,11 0 0,1 76,44 V45.5 Z" />
+
+    <!-- Crisp calendar day grid dots -->
+    <path
+        android:fillAlpha="0.36"
+        android:fillColor="@android:color/system_accent1_700"
+        android:pathData="M41,55 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 M52,55 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 M63,55 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0 M41,65 m-2.8,0 a2.8,2.8 0 1,0 5.6,0 a2.8,2.8 0 1,0 -5.6,0" />
+
+    <!-- Bold highlighted Today circle -->
+    <path
+        android:fillColor="@android:color/system_accent1_600"
+        android:pathData="M52,65 m-4.8,0 a4.8,4.8 0 1,0 9.6,0 a4.8,4.8 0 1,0 -9.6,0" />
+
+    <!-- Soft elevation shadow under Wave '+' badge -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.39"
+        android:scaleY="0.39"
+        android:translateX="17"
+        android:translateY="14.5">
+        <path
+            android:fillColor="#2E000000"
+            android:pathData="M80.3,64.9 Q78.7,78.7 64.9,80.3 Q54.0,89.0 43.1,80.3 Q29.3,78.7 27.7,64.9 Q19.0,54.0 27.7,43.1 Q29.3,29.3 43.1,27.7 Q54.0,19.0 64.9,27.7 Q78.7,29.3 80.3,43.1 Q89.0,54.0 80.3,64.9 Z" />
+    </group>
+
+    <!-- Overlapping expressive 8-lobe Wave/Cookie '+' FAB in dynamic tertiary accent -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.39"
+        android:scaleY="0.39"
+        android:translateX="17"
+        android:translateY="13">
+        <path
+            android:fillColor="@android:color/system_accent3_500"
+            android:pathData="M80.3,64.9 Q78.7,78.7 64.9,80.3 Q54.0,89.0 43.1,80.3 Q29.3,78.7 27.7,64.9 Q19.0,54.0 27.7,43.1 Q29.3,29.3 43.1,27.7 Q54.0,19.0 64.9,27.7 Q78.7,29.3 80.3,43.1 Q89.0,54.0 80.3,64.9 Z" />
+    </group>
+
+    <!-- Crisp '+' glyph inside Wave badge -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M66.2,67 H75.8 M71,62.2 V71.8"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.8" />
+</vector>

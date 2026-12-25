@@ -1,0 +1,141 @@
+<resources>
+    <string name="app_name">Calendar M3</string>
+    <string name="widget_name">Month Calendar M3</string>
+    <string name="widget_description">Material 3 Expressive monthly calendar widget (4x4+) with events, birthdays, and agenda popup.</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_widget">Widgets</string>
+    <string name="tab_calendars">Calendars</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_add_event">Add event</string>
+    <string name="cd_open_settings">Widget settings</string>
+    <string name="cd_prev_day">Previous day</string>
+    <string name="cd_next_day">Next day</string>
+    <string name="cd_prev_year">Previous year</string>
+    <string name="cd_next_year">Next year</string>
+    <string name="cd_close">Close</string>
+
+    <!-- Relative Dates & Popup -->
+    <string name="rel_today">Today</string>
+    <string name="rel_tomorrow">Tomorrow</string>
+    <string name="rel_yesterday">Yesterday</string>
+    <string name="rel_in_days">In %1$d days</string>
+    <string name="rel_days_ago">%1$d days ago</string>
+    <string name="label_all_day">All day</string>
+    <string name="label_birthday">Birthday</string>
+    <string name="birthday_age_badge">🎂 %1$d</string>
+    <string name="popup_no_events">No events scheduled for this day</string>
+    <string name="permission_calendar_needed_popup">Grant Calendar permission in the app to view your events here.</string>
+    <string name="action_open_app_settings">Open App</string>
+    <string name="action_open_calendar">Calendar</string>
+    <string name="action_add_event">Add event</string>
+
+    <!-- Hero & Per-Widget Selector -->
+    <string name="hero_active_section">Editing section</string>
+    <string name="hero_no_widgets_desc">Customize your 4×4 calendar template and pin it to your home screen. Each placed widget gets its own independent settings.</string>
+    <string name="hero_placed_widgets_desc">Active widgets on home screen: %1$d. Every change updates this widget immediately.</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_to_home_screen">Add 4×4</string>
+    <string name="widget_slot_name">Widget #%1$d</string>
+    <string name="widget_template_name">New widget template</string>
+    <string name="pin_widget_sent">Pin request sent to launcher.</string>
+    <string name="pin_widget_unsupported">Your launcher does not support pinning — add “Month Calendar M3” manually.</string>
+    <string name="configure_done">Apply to widget</string>
+    <string name="preview_size_badge">4×4</string>
+    <string name="preview_demo_subtitle">Sample events • grant Calendar access for live data</string>
+    <string name="preview_live_subtitle">Live home-screen preview • Dynamic Color</string>
+
+    <!-- Themes -->
+    <string name="section_themes">Widget theme</string>
+    <string name="section_themes_subtitle">Adapts automatically to your wallpaper colors</string>
+    <string name="theme_month_classic">Month Classic M3</string>
+    <string name="theme_month_classic_short">Header &amp; + FAB</string>
+    <string name="theme_m3_expressive">M3 Expressive</string>
+    <string name="theme_m3_expressive_short">Pixel unified card</string>
+    <string name="theme_surface_minimal">Surface Minimal</string>
+    <string name="theme_surface_minimal_short">Flat &amp; crisp</string>
+    <string name="theme_translucent_glass">Translucent</string>
+    <string name="theme_translucent_glass_short">Soft wallpaper tint</string>
+    <string name="theme_amoled_contrast">AMOLED</string>
+    <string name="theme_amoled_contrast_short">Deep pure black</string>
+    <string name="theme_tonal_accent">Tonal Accent</string>
+    <string name="theme_tonal_accent_short">Rich Material You</string>
+
+    <!-- Visual Customization -->
+    <string name="section_appearance">Style &amp; indicators</string>
+    <string name="section_appearance_subtitle">Today shape, event dots, and opacity</string>
+    <string name="label_today_shape">Today marker shape</string>
+    <string name="shape_circle">Circle</string>
+    <string name="shape_squircle">Squircle</string>
+    <string name="shape_cookie">Cookie</string>
+    <string name="label_indicator_style">Event indicators</string>
+    <string name="indicator_dots">Dots</string>
+    <string name="indicator_bars">Bars</string>
+    <string name="label_indicator_colors">Indicator colors</string>
+    <string name="color_mode_calendar">Calendar</string>
+    <string name="color_mode_dynamic">Material You</string>
+    <string name="label_bg_opacity">Background opacity</string>
+
+    <!-- Calendars Screen -->
+    <string name="section_permissions">System permissions</string>
+    <string name="section_permissions_subtitle">Needed to sync events and friends’ birthdays</string>
+    <string name="perm_calendar_title">Calendar access</string>
+    <string name="perm_calendar_desc">Google &amp; local calendar events</string>
+    <string name="perm_contacts_title">Contacts access (optional)</string>
+    <string name="perm_contacts_desc">Friends’ birthdays with gift icon &amp; age</string>
+    <string name="perm_granted">Granted ✓</string>
+    <string name="perm_grant">Grant</string>
+    <string name="section_birthdays">Birthdays</string>
+    <string name="section_birthdays_subtitle">Display options for %1$s</string>
+    <string name="setting_show_gift_icon">Gift icon for birthdays</string>
+    <string name="setting_show_gift_icon_desc">Show miniature gift badge under birthday dates</string>
+    <string name="setting_contacts_birthdays">Include Contacts birthdays</string>
+    <string name="setting_contacts_birthdays_desc">Pull birthdays from your address book</string>
+    <string name="section_calendars_for_widget">Calendars for %1$s</string>
+    <string name="no_calendars_found">No calendars found. Grant Calendar permission or sync an account.</string>
+    <string name="calendar_local_account">Local calendars</string>
+
+    <!-- Settings Screen -->
+    <string name="section_grid_layout">Grid &amp; calendar</string>
+    <string name="section_grid_layout_subtitle">Layout options for %1$s</string>
+    <string name="section_interaction">Buttons &amp; interaction</string>
+    <string name="section_interaction_subtitle">Tap actions, header controls, and section label</string>
+    <string name="label_custom_widget_name">Section name</string>
+    <string name="hint_custom_widget_name">e.g. Personal, Work…</string>
+    <string name="label_first_day_of_week">First day of week</string>
+    <string name="first_day_system">System</string>
+    <string name="first_day_monday">Mon</string>
+    <string name="first_day_sunday">Sun</string>
+    <string name="first_day_saturday">Sat</string>
+    <string name="label_day_tap_action">Tapping a date</string>
+    <string name="tap_action_popup">Agenda popup</string>
+    <string name="tap_action_calendar">Open calendar</string>
+    <string name="setting_week_numbers">Show week numbers</string>
+    <string name="setting_highlight_weekends">Highlight weekends</string>
+    <string name="setting_adjacent_days">Show adjacent month days</string>
+    <string name="setting_adjacent_events">Indicators on adjacent days</string>
+    <string name="setting_lunar_calendar">Show lunar calendar day</string>
+    <string name="setting_show_add_button">Show + button on widget</string>
+    <string name="setting_show_menu_button">Show ☰ button on widget</string>
+    <string name="action_reset_to_current_month">Reset widget to current month</string>
+
+    <string name="section_language">App &amp; widget language</string>
+    <string name="section_language_subtitle">Applies immediately to UI and all widgets</string>
+    <string name="lang_system">System</string>
+    <string name="lang_ukrainian">Українська</string>
+    <string name="lang_english">English</string>
+    <string name="section_calendar_app">Default calendar &amp; sync</string>
+    <string name="section_calendar_app_subtitle">Used when creating or opening events</string>
+    <string name="preferred_calendar_auto">System default</string>
+    <string name="action_refresh_all_widgets">Refresh all widgets now</string>
+    <string name="snackbar_widgets_refreshed">Widgets refreshed.</string>
+
+    <!-- Support Ukraine -->
+    <string name="section_ukraine_title">Made in Ukraine 🇺🇦</string>
+    <string name="section_ukraine_subtitle">Free, open-source, no ads</string>
+    <string name="section_ukraine_body">This widget was created in Ukraine during Russian bombings. If you enjoy using it, please consider supporting Ukraine with a donation.</string>
+    <string name="donate_u24_label">Donate via UNITED24</string>
+    <string name="donate_savelife_label">Donate to Come Back Alive</string>
+</resources>
